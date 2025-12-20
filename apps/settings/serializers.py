@@ -1,7 +1,7 @@
 from rest_framework import serializers
 
 from apps.settings.models import Category
-from apps.settings.models import Models
+
 
 class CategorySerializer(serializers.ModelSerializer):
     class Meta:
