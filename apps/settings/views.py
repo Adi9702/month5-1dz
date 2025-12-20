@@ -8,6 +8,3 @@ class CategoryAPIView(ListAPIView):
     queryset = Category.objects.all()
     serializer_class = CategorySerializer
     
-class ModelsAPIView(ListAPIView):
-    queryset = Models.objects.all()
-    serializer_class = ModelsSerializers

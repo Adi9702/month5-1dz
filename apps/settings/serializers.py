@@ -9,7 +9,3 @@ class CategorySerializer(serializers.ModelSerializer):
         fields = ['id', 'title']
         # fields = "__all__"  - это второй вариант
 
-class ModelsSerializers(serializers.ModelSerializer):
-    class Meta:
-        model = Models
-        fields = ['id', 'title']
