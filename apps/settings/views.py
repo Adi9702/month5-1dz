@@ -1,8 +1,8 @@
 from django.shortcuts import render
 from rest_framework.generics import ListAPIView
 
-from apps.settings.models import Category, Models
-from apps.settings.serializers import CategorySerializer, ModelsSerializers
+from apps.settings.models import Category
+from apps.settings.serializers import CategorySerializer
 
 class CategoryAPIView(ListAPIView):
     queryset = Category.objects.all()
