@@ -136,9 +136,8 @@ REST_FRAMEWORK = {
         "rest_framework.filters.OrderingFilter",
     ],
     # "DEFAULT_PAGINATION_CLASS": "apps.common.pagination.StandardResultsSetPagination",
-    "PAGE_SIZE": 20,
+    # "PAGE_SIZE": 20,
 }
-
 REDIS_URL = ("redis://127.0.0.1:6379/1")
 
 CACHES = {

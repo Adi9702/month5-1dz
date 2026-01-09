@@ -1,6 +1,7 @@
 from django.db import models
-from apps.settings.models import Category, Models
+from apps.settings.models import Category
 
+# это класс модели продукта
 class Product(models.Model):
     title = models.CharField(max_length=255, verbose_name="Заголовок")
     description = models.TextField(verbose_name="Описание товара")
@@ -16,6 +17,8 @@ class Product(models.Model):
         verbose_name = "Продукты"
         verbose_name_plural = "Продукты"
 
+
+# это класс модели изображения продукта
 class ProductImage(models.Model):
     product = models.ForeignKey(Product, on_delete=models.CASCADE, related_name="img")
     image = models.ImageField(upload_to="products/")

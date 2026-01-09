@@ -1,3 +1,4 @@
+# Позволяет фильтровать продукты по цене (min_price, max_price), категории и статусу активности
 import django_filters
 from apps.product.models import Product
 
